@@ -1,0 +1,11 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "拾物记极简离线生活台账" },
+    { "name": "EntryAbility_desc", "value": "拾物记" },
+    { "name": "EntryAbility_label", "value": "拾物记" },
+    { "name": "EntryFormAbility_desc", "value": "拾物记桌面卡片" },
+    { "name": "EntryFormAbility_label", "value": "拾物记" },
+    { "name": "widget_desc", "value": "查看今日日均花销与近期到期提醒" },
+    { "name": "widget_display_name", "value": "拾物记 · 今日账本" }
+  ]
+}
